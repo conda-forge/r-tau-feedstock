@@ -1,18 +1,18 @@
-{% set version = "0.0-29" %}
+{% set version = "0.0-30" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-tau
-  version: "{{ version|replace('-', '_') }}"
+  version: {{ version|replace('-', '_') }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/tau_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tau/tau_{{ version }}.tar.gz
-  sha256: b80ea73df1437a01e3d29f36fd3d7d87c54ef9d23f46583acbcfda49c5a050f9
+  sha256: 0845d36c86b9a293c212b34482467be8af5ef60050f37aa44ad257b64b20b446
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
